@@ -79,7 +79,7 @@ export default function RootLayout({ children }) {
                 <div className={`absolute left-27  bg-amber-100 rounded-3xl h-9.5 overflow-hidden transition-all duration-500 ease-in ${searchBtnOpen ? "w-60" : "w-0"
                   }`}>
 
-                  <input className="rounded-3xl h-9.5 w-full bg-amber-100  focus:outline-primary80" type="text" />
+                  <input className="rounded-3xl h-9.5 w-full bg-amber-100  focus:outline-primary80 pr-3 pb-0.75 font-primary text-purple-title text-sm" type="text" placeholder="جست و جو کنید..." />
                 </div>
 
 
