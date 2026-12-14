@@ -1,8 +1,8 @@
 import React from 'react'
 
-function CircleBtn({children}) {
+function CircleBtn({children, onClick}) {
   return (
-    <button className='flex justify-center items-center w-9.5 h-9.5  rounded-full bg-primary80 text-primary10 cursor-pointer  '>{children}</button>
+    <button onClick={onClick} className=' relative z-10 flex justify-center items-center w-9.5 h-9.5  rounded-full bg-primary80 hover:bg-primary70 text-primary10 cursor-pointer  '>{children}</button>
   )
 }
 

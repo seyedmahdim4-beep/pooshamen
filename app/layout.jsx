@@ -1,11 +1,15 @@
-
+"use client";
 import SmallBtn from "./components/SmallBtn";
 import CircleBtn from "./components/CircleBtn";
 import "./globals.css";
+import useToggle from "./hooks/useToggle";
 
 
 
 export default function RootLayout({ children }) {
+
+  const [searchBtnOpen, setSearchBtnOpen] = useToggle(false);
+
   return (
     <html
       lang="fa"
@@ -52,24 +56,51 @@ export default function RootLayout({ children }) {
               <a href="/">تماس با ما</a>
               <a href="/">وبلاگ</a>
             </nav>
-
+            {/* logo */}
             <div className="flex items-center gap-x-4 w-53 h-18.5">
               <img className="w-18.5 h-18.5" src="./icons/logo.svg" />
 
               <div className="w-32.5 h-6 text-[38px] font-primary font-semibold leading-6 text-purple-title ">پوشامن</div>
             </div>
+            {/* header btns */}
+            <div className="flex items-center justify-center  *:transition-all duration-400 *:delay-75" >
 
-            <div className="flex items-center justify-center gap-x-4 *:hover:bg-primary70 *:transition-all duration-400 *:delay-75" >
-              <CircleBtn><img className="" src="/icons/heart.svg" /></CircleBtn>
-              <CircleBtn><img className="" src="/icons/search-normal.svg" /></CircleBtn>
-              <CircleBtn><img className="" src="/icons/shopping-cart.svg" /></CircleBtn>
+              <div className={`transition-transform duration-400 ease-in ${searchBtnOpen ? "translate-x-28" : "-translate-x-20"
+                } z-20 `}>
+                <CircleBtn>
+                  <img src="/icons/heart.svg" />
+                </CircleBtn>
+              </div>
 
-              <SmallBtn className="flex items-center justify-center text-primary10 bg-primary80 rounded-lg ">
 
-                <img className="w-6 h-6" src="icons/profile.svg" />
-                ورود / ثبت نام
+              {/* search box */}
+              <div className="relative flex items-center justify-center w-60 py-0">
 
-              </SmallBtn>
+                <div className={`absolute left-27  bg-amber-100 rounded-3xl h-9.5 overflow-hidden transition-all duration-500 ease-in ${searchBtnOpen ? "w-60" : "w-0"
+                  }`}>
+
+                  <input className="rounded-3xl h-9.5 w-full bg-amber-100  focus:outline-primary80" type="text" />
+                </div>
+
+
+                <CircleBtn onClick={setSearchBtnOpen} ><img className="" src="/icons/search-normal.svg" /></CircleBtn>
+
+              </div>
+
+
+              <div className="-mr-20 ml-10">
+                <CircleBtn><img className="" src="/icons/shopping-cart.svg" /></CircleBtn>
+              </div>
+
+              <div>
+                <SmallBtn className="flex items-center justify-center text-primary10 bg-primary80   hover:bg-primary70 rounded-lg  ">
+
+                  <img className="w-6 h-6" src="icons/profile.svg" />
+                  ورود / ثبت نام
+
+                </SmallBtn>
+              </div>
+
 
             </div>
 
