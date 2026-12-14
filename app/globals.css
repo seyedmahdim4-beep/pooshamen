@@ -1,26 +1,69 @@
+
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+
+
+@theme {
+  /* colors */
+  --color-primary10: #EBFEFE;
+  --color-primary20: #C9FDFE;
+  --color-primary30: #64FBFE;
+  --color-primary40: #40F6F9;
+  --color-primary50: #23CDD0;
+  --color-primary60: #40F6F9;
+  --color-primary70: #23CDD0;
+  --color-primary80: #0EA5A8;
+  --color-primary90: #007C7F;
+  --color-primary100: #005456;
+
+  --color-neutral10: #FFFFFF;
+  --color-neutral20: #EDEDED;
+  --color-neutral30: #D9D9D9;
+  --color-neutral40: #C5C1C1;
+  --color-neutral50: #B0ABAB;
+  --color-neutral60: #9C9494;
+  --color-neutral70: #877F7F;
+  --color-neutral80: #736A6A;
+  --color-neutral90: #5F5656;
+  --color-neutral100: #4A4242;
+
+  --color-success10: #EDFFFA;
+  --color-success20: #CDFFF1;
+  --color-success30: #ADFFE8;
+  --color-success40: #8DFFE0;
+  --color-success50: #6DFFD7;
+  --color-success60: #4DFFCE;
+  --color-success70: #2FE8B5;
+  --color-success80: #13BF90;
+  --color-success90: #00966D;
+  --color-success100: #006D4F;
+
+  --color-alert10: #FFE7ED;
+  --color-alert20: #FFBECD;
+  --color-alert30: #FF94AC;
+  --color-alert40: #FF6A8C;
+  --color-alert50: #FF406C;
+  --color-alert60: #FF164C;
+  --color-alert70: #D80032;
+  --color-alert80: #D80032;
+  --color-alert90: #86001F;
+  --color-alert100: #5E0016;
+
+
+  --color-purple-title: #172033;
+
+  /* fonts */
+  --font-primary: "IRANSansX", sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+@font-face {
+  font-family: "IRANSansX";
+  src: url("/fonts/IRANSansX-Bold.woff2") format("woff2");
+  font-weight: 700;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@font-face {
+  font-family: "IRANSansX";
+  src: url("/fonts/IRANSansX-DemiBold.woff2") format("woff2");
+  font-weight: 600;
 }
