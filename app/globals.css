@@ -2,7 +2,6 @@
 @import "tailwindcss";
 
 
-
 @theme {
   /* colors */
   --color-primary10: #EBFEFE;
@@ -66,4 +65,7 @@
   font-family: "IRANSansX";
   src: url("/fonts/IRANSansX-DemiBold.woff2") format("woff2");
   font-weight: 600;
+}
+.container{
+  @apply mx-20 max-w-[1280px]
 }
