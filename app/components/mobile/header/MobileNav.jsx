@@ -10,7 +10,7 @@ function MobileNav({openMenu,setOpenMenu}) {
 
 
     return (
-        <div className={`absolute h-screen  top-0 ${openMenu ? "right-0" :"-right-80"} transition-all duration-700 ease-out bg-[#F7F4EF] z-20 `}>
+        <div className={`fixed bottom-0 min-h-screen overflow-y-scroll top-0 ${openMenu ? "-right-2" :"-right-100"} transition-all duration-700 ease-out bg-[#F7F4EF] z-20 `}>
             <div className="flex justify-center items-center gap-x-2 h-14 mt-4 ">
 
                 <div className="w-16 h-16">
@@ -66,7 +66,7 @@ function MobileNav({openMenu,setOpenMenu}) {
                 </a>
             </nav>
 
-            <div>
+            <div className='mb-10'>
                 <SmallBtn className='bg-primary70 h-10.5 text-primary10 px-10 mr-15 py-1.25  leading-7.5 rounded-md   '>ورود | ثبت نام</SmallBtn>
             </div>
 

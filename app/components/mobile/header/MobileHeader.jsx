@@ -7,8 +7,8 @@ function MobileHeader() {
     const [openMenu,setOpenMenu]=useToggle(false)
     return (
         <>
-            <header className="block md:hidden">
-                <div className="flex items-center justify-between m-4">
+            <header className="block md:hidden ">
+                <div className="flex items-center justify-between m-4 ">
                     {/* hamberger menu */}
                     <div onClick={setOpenMenu} className="w-10 h-10">
                         <img src="/icons/menu.png" alt="" />

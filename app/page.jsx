@@ -1,5 +1,15 @@
+"use client"
+import React from 'react'
+import HeroSection from './components/HeroSection'
 
+function page() {
+    return (
+        <div>
 
-export default function Home() {
-  
+            <HeroSection />
+
+        </div>
+    )
 }
+
+export default page
