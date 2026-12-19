@@ -67,5 +67,5 @@
   font-weight: 600;
 }
 .container {
-  @apply  max-w-[1280px] mx-auto lg:px-4;
+  @apply  max-w-[1280px] sm:mx-auto lg:px-4;
 }
