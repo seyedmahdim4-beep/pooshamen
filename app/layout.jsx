@@ -105,7 +105,7 @@ export default function RootLayout({ children }) {
 
             <div className="">
               <SmallBtn className="flex items-center justify-between  text-primary10 md:text-xs lg:text-sm bg-primary80 hover:bg-primary70 rounded-lg">
-                <img className="md:w-4 md:w-4 lg:w-5 lg:h-5 xl:w-6 xl:h-6" src="/icons/profile.svg" />
+                <img className=" lg:w-5 lg:h-5 xl:w-6 xl:h-6" src="/icons/profile.svg" />
                 ورود / ثبت نام
               </SmallBtn>
             </div>

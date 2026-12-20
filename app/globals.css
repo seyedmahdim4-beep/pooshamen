@@ -66,6 +66,9 @@
   src: url("/fonts/IRANSansX-DemiBold.woff2") format("woff2");
   font-weight: 600;
 }
+*{
+  @apply font-primary
+}
 .container {
   @apply  max-w-[1280px] sm:mx-auto lg:px-4;
 }

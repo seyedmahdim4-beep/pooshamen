@@ -2,7 +2,7 @@ import React from 'react'
 
 function Trust() {
     return (
-        <div className='container flex flex-col items-center justify-center gap-y-12 my-14 py-6 md:py-10 md:px-23 font-primary text-purple-title bg-neutral30 rounded-3xl shadow-[0px_0px_10px_0px_#00000014]'>
+        <div className='container flex flex-col items-center justify-center gap-y-12 my-14 py-6 md:py-10 md:px-23 font-primary text-purple-title bg-neutral20 rounded-3xl shadow-[0px_0px_10px_0px_#00000014]'>
             {/* tittle */}
             <div className='flex flex-col justify-center items-center gap-y-4 mx-6.75 '>
                 <h4 className='text-xl md:text-[28px] leading-7.5 md:leading-7'>پوشامن، همراه شما در انتخابی بهتر</h4>
