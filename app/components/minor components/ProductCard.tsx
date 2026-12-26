@@ -1,10 +1,24 @@
 
 import React from 'react'
 
-function ProductCard({ product }) {
+type Product = {
+    id: number;
+    title: string;
+    category: string;
+    price: number;
+    oldPrice: number;
+    image: string;
+    colors: {
+        name: string;
+        hex: string;
+    }[];
+    extraColors: number;
+};
+
+function ProductCard({ product }: { product: Product }) {
 
     return (
-        <div className='flex flex-col items-center justify-center gap-y-4 bg-neutral20 rounded-2xl shadow-[0_0_8px_2px_#00000040] py-6 px-4 '>
+        <div className='flex flex-col items-center justify-center gap-y-4 bg-neutral20 rounded-2xl shadow-[0_0_8px_1px_#00000040] py-6 px-4'>
 
             <img src={product.image} alt={product.title} />
 
@@ -17,7 +31,7 @@ function ProductCard({ product }) {
                 )}
 
                 {product.colors.map((color, index) => (
-                    
+
                     <div
                         key={index}
                         title={color.name}

@@ -1,13 +1,22 @@
+
 import React from 'react'
 
-function ContainerHeader({title}) {
+type ContainerHeaderProps = {
+    title: string;
+}
+
+function ContainerHeader({ title }: ContainerHeaderProps) {
     return (
         <div className='container flex items-center justify-between text-primary90'>
 
-            <h6 className='text-sm sm:text-xl leading-6 sm:leading-7.5 '>{title}</h6>
-            
+            <h6 className='text-sm sm:text-xl leading-6 sm:leading-7.5'>
+                {title}
+            </h6>
+
             <div className='flex items-center justify-between gap-x-1'>
-                <div className='font-semibold text-xs sm:text-base leading-6 sm:leading-7.5 '>مشاهده همه</div>
+                <div className='font-semibold text-xs sm:text-base leading-6 sm:leading-7.5'>
+                    مشاهده همه
+                </div>
 
                 <svg
                     className='w-4 h-4 rotate-90 stroke-primary90'
@@ -21,7 +30,6 @@ function ContainerHeader({title}) {
                         strokeMiterlimit="10"
                         strokeLinecap="round"
                         strokeLinejoin="round"
-                        
                     />
                 </svg>
 

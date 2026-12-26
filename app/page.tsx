@@ -1,17 +1,19 @@
-"use client"
+
+"use client";
+
 import React from 'react'
 import HeroSection from './components/HeroSection'
 import Trust from './components/Trust'
-import ProdutsBox from './components/NewProductsBox'
+import ProdutsBox from './components/ProdutsBox'
 
-function page() {
+function Page() {
     return (
         <div>
             <HeroSection />
-            <ProdutsBox/>
+            <ProdutsBox />
             <Trust />
         </div>
     )
 }
 
-export default page
+export default Page

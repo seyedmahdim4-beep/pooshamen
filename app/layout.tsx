@@ -1,12 +1,18 @@
 
 "use client";
+
+import type { ReactNode } from "react";
 import SmallBtn from "./components/btns/SmallBtn";
 import CircleBtn from "./components/btns/CircleBtn";
 import "./globals.css";
 import useToggle from "./hooks/useToggle";
 import MobileHeader from "./components/mobile/header/MobileHeader";
 
-export default function RootLayout({ children }) {
+type RootLayoutProps = {
+  children: ReactNode;
+};
+
+export default function RootLayout({ children }: RootLayoutProps) {
 
   const [searchBtnOpen, setSearchBtnOpen] = useToggle(false);
 
@@ -26,10 +32,10 @@ export default function RootLayout({ children }) {
           </div>
 
           {/* main header */}
-          <div className="hidden md:flex items-center justify-center md:gap-x-5 lg:gap-x-9 xl:gap-x-19  h-28.5">
+          <div className="hidden md:flex items-center justify-center md:gap-x-5 lg:gap-x-9 xl:gap-x-19 h-28.5">
 
             {/* nav bar */}
-            <nav className="flex justify-between md:gap-x-1  lg:gap-x-5 w-94 lg:w-[421px] md:text-xs lg:*:text-sm *:leading-6 *:font-primary *:font-semibold *:text-purple-title [&>a:hover]:text-primary90 *:transition-all *:delay-75 [&>a:hover]:font-bold">
+            <nav className="flex justify-between md:gap-x-1 lg:gap-x-5 w-94 lg:w-[421px] md:text-xs lg:*:text-sm *:leading-6 *:font-primary *:font-semibold *:text-purple-title [&>a:hover]:text-primary90 *:transition-all *:delay-75 [&>a:hover]:font-bold">
 
               <div className="relative group">
 
@@ -62,7 +68,7 @@ export default function RootLayout({ children }) {
             <div className="flex items-center lg:gap-x-2 xl:gap-x-4 xl:w-53 xl:h-18.5">
               <img className="lg:w-14 lg:h-14 xl:w-18.5 xl:h-18.5" src="/icons/logo.svg" />
 
-              <div className=" lg:w-20 lg:h-6 xl:w-32.5 xl:h-6 lg:text-[25px] xl:text-[38px] font-primary font-semibold leading-6 text-purple-title">
+              <div className="lg:w-20 lg:h-6 xl:w-32.5 xl:h-6 lg:text-[25px] xl:text-[38px] font-primary font-semibold leading-6 text-purple-title">
                 پوشامن
               </div>
             </div>
@@ -73,8 +79,7 @@ export default function RootLayout({ children }) {
               {/* search box */}
               <div className="relative flex items-center justify-center w-fit py-0">
 
-                <div className={`absolute left-10 bg-amber-100 rounded-3xl h-9.5 overflow-hidden transition-all duration-500 ease-in ${searchBtnOpen ? "w-60" : "w-0"
-                  }`}>
+                <div className={`absolute left-10 bg-amber-100 rounded-3xl h-9.5 overflow-hidden transition-all duration-500 ease-in ${searchBtnOpen ? "w-60" : "w-0"}`}>
 
                   <input
                     className="rounded-3xl h-9.5 w-full bg-amber-100 focus:outline-primary80 pr-3 pb-0.75 font-primary text-purple-title text-sm"
@@ -89,8 +94,7 @@ export default function RootLayout({ children }) {
 
               </div>
 
-              <div className={`transition-transform duration-400 ease-in
-               z-20`}>
+              <div className="transition-transform duration-400 ease-in z-20">
                 <CircleBtn>
                   <img src="/icons/heart.svg" />
                 </CircleBtn>
@@ -103,9 +107,9 @@ export default function RootLayout({ children }) {
               </div>
             </div>
 
-            <div className="">
-              <SmallBtn className="flex items-center justify-between  text-primary10 md:text-xs lg:text-sm bg-primary80 hover:bg-primary70 rounded-lg">
-                <img className=" lg:w-5 lg:h-5 xl:w-6 xl:h-6" src="/icons/profile.svg" />
+            <div>
+              <SmallBtn className="flex items-center justify-between text-primary10 md:text-xs lg:text-sm bg-primary80 hover:bg-primary70 rounded-lg">
+                <img className="lg:w-5 lg:h-5 xl:w-6 xl:h-6" src="/icons/profile.svg" />
                 ورود / ثبت نام
               </SmallBtn>
             </div>
@@ -113,7 +117,7 @@ export default function RootLayout({ children }) {
           </div>
         </header>
 
-        {/* mobile HEADER  */}
+        {/* mobile HEADER */}
         <MobileHeader />
 
         <main>{children}</main>
