@@ -7,7 +7,7 @@ type SmallBtnProps = {
 
 function SmallBtn({ children, className = "" }: SmallBtnProps) {
     return (
-        <button className={`flex items-center justify-center h-14.5 p-2 font-primary leading-7.5 cursor-pointer ${className}`}>
+        <button className={`flex items-center justify-center h-9.5 p-2 font-primary leading-7.5 cursor-pointer ${className}`}>
             {children}
         </button>
     );

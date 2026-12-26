@@ -4,7 +4,7 @@ import SmallBtn from './btns/SmallBtn'
 
 function HeroSection() {
     return (
-        <div className='container flex flex-col-reverse lg:flex-row items-center justify-center md:justify-between gap-y-6 mt-6'>
+        <div className='container lg:px-4 flex flex-col-reverse lg:flex-row items-center justify-center md:justify-between gap-y-6 mt-6'>
             {/* hero title */}
             <div className='font-primary pr-6 md:pr-0'>
                 <h4 className='text-xl leading-7.5 xl:text-[28px] text-primary70 xl:leading-7 mb-8'>کالکشن جدید 2027</h4>

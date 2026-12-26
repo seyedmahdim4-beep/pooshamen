@@ -21,11 +21,11 @@ function ProdutsBox() {
 
     const products: Product[] = [
         {
-            id: 4,
+            id: 1,
             title: "ست تیشرت یقه دار و شلوار کبریتی",
             category: "ست مردانه",
-            price: 399000,
-            oldPrice: 550000,
+            price: 1399000,
+            oldPrice: 1550000,
             image: "/images/products/kebriti.png",
             colors: [
                 { name: "مشکی", hex: "#000000" },
@@ -35,10 +35,10 @@ function ProdutsBox() {
             extraColors: 0,
         },
         {
-            id: 3,
+            id: 2,
             title: "تیشرت مراکشی کبریتی پنبه لاکرا",
             category: "تیشرت",
-            price: 299000,
+            price: 799000,
             oldPrice: 860000,
             image: "/images/products/sabz.png",
             colors: [
@@ -49,11 +49,11 @@ function ProdutsBox() {
             extraColors: 3,
         },
         {
-            id: 2,
+            id: 3,
             title: "دورس سه نخ ساده بیسیک",
             category: "دورس",
-            price: 399000,
-            oldPrice: 550000,
+            price: 1399000,
+            oldPrice: 1550000,
             image: "/images/products/abi.png",
             colors: [
                 { name: "سبزآبی", hex: "#07877E" },
@@ -63,11 +63,11 @@ function ProdutsBox() {
             extraColors: 3,
         },
         {
-            id: 1,
+            id: 4,
             title: "هودی سه نخ بیسیک",
             category: "هودی",
-            price: 499000,
-            oldPrice: 599000,
+            price: 1499000,
+            oldPrice: 1599000,
             image: "/images/products/3nakh.png",
             colors: [
                 { name: "نسکافه‌ای", hex: "#A58B7C" },
