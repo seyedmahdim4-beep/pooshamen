@@ -6,6 +6,7 @@ import HeroSection from './components/HeroSection'
 import Trust from './components/Trust'
 import ProdutsBox from './components/ProdutsBox'
 import DiscountBox from './components/DiscountBox';
+import CategoryBanners from './components/CategoryBanners';
 
 function Page() {
     return (
@@ -14,6 +15,7 @@ function Page() {
             <ProdutsBox />
             <Trust />
             <DiscountBox/>
+            <CategoryBanners/>
         </div>
     )
 }
