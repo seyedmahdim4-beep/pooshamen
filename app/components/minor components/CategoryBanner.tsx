@@ -26,7 +26,7 @@ function CategoryBanner({ banner, className }: CategoryBannerProps) {
                     {banner.title}
                 </h6>
 
-                <div className="flex flex-wrap items-center gap-y-2 gap-x-4">
+                <div className="flex flex-wrap items-center gap-y-2 gap-x-1 md:gap-x-4">
                     <CategoryBtn>{banner.btn1}</CategoryBtn>
                     <CategoryBtn>{banner.btn2}</CategoryBtn>
                 </div>

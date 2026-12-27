@@ -7,6 +7,7 @@ import Trust from './components/Trust'
 import ProdutsBox from './components/ProdutsBox'
 import DiscountBox from './components/DiscountBox';
 import CategoryBanners from './components/CategoryBanners';
+import BestSellsBox from './components/BestSellsBox';
 
 function Page() {
     return (
@@ -16,6 +17,7 @@ function Page() {
             <Trust />
             <DiscountBox/>
             <CategoryBanners/>
+            <BestSellsBox/>
         </div>
     )
 }
