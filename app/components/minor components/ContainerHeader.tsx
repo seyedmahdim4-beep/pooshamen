@@ -3,11 +3,12 @@ import React from 'react'
 
 type ContainerHeaderProps = {
     title: string;
+    className?: string;
 }
 
-function ContainerHeader({ title }: ContainerHeaderProps) {
+function ContainerHeader({ title,className  }: ContainerHeaderProps) {
     return (
-        <div className='container flex items-center justify-between text-primary90'>
+        <div className={`container flex items-center justify-between text-primary90 ${className} `}>
 
             <h6 className='text-base sm:text-xl leading-6 sm:leading-7.5'>
                 {title}

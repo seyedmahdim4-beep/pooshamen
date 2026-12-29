@@ -8,6 +8,8 @@ import ProdutsBox from './components/ProdutsBox'
 import DiscountBox from './components/DiscountBox';
 import CategoryBanners from './components/CategoryBanners';
 import BestSellsBox from './components/BestSellsBox';
+import AdvertiseContainer from './components/AdvertiseContainer';
+import ArticlesContainer from './components/ArticlesContainer';
 
 function Page() {
     return (
@@ -18,6 +20,8 @@ function Page() {
             <DiscountBox/>
             <CategoryBanners/>
             <BestSellsBox/>
+            <AdvertiseContainer/>
+            <ArticlesContainer/>
         </div>
     )
 }
