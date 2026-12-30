@@ -7,6 +7,7 @@ import CircleBtn from "./components/btns/CircleBtn";
 import "./globals.css";
 import useToggle from "./hooks/useToggle";
 import MobileHeader from "./components/mobile/header/MobileHeader";
+import Footer from "./components/Footer";
 
 type RootLayoutProps = {
   children: ReactNode;
@@ -121,6 +122,10 @@ export default function RootLayout({ children }: RootLayoutProps) {
         <MobileHeader />
 
         <main>{children}</main>
+
+        {/* FOOTER */}
+
+        <Footer />
 
       </body>
     </html>
